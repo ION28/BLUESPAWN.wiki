@@ -2,23 +2,24 @@ BLUESPAWN consists of three main modules - Hunt, Monitor, and React. Each of the
 
 Each module consists of multiple sub-modules.
 
-Sub-modules in Hunt:
-* Registry
-* Processes
-* Services
-* File System
-* Drivers
-
-Sub-modules in Monitor
+* Hunt
+    * Configuration-Settings
+        * CollectInfo.(h/cpp)
+        * Registry.(h/cpp)
+        * Services.(h/cpp)
+        * Drivers.(h/cpp)
+    * FileSystem
+        * FileSystem.(h/cpp)
+    * ProcessAnalyze
+* Monitor
+    * FileMonitor (File System Minifilter)
+    * ProcessMonitor
+    * RegistryMonitor
+    * UserHooking
+    * ETW??
+    * SSDTHooking??
+* React
+* BLUESPAWN (main)
+    * BLUESPAWN.cpp
 * Logging
-* Network
-* ETW
-* SDDT Hooking via Kernel Mode Driver
-* File System Minifilter Driver
-
-Sub-modules in react:
-* Registry
-* Processes
-* Services
-* File System
-* Drivers
+    * Output.(h/cpp)
