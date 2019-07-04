@@ -25,7 +25,8 @@ Each module consists of multiple sub-modules.
 * BLUESPAWN (main)
     * BLUESPAWN.cpp
 * Logging
-    * `Output.(h/cpp)`
+    * `ConsoleOutput.(h/cpp)`
+    * `FileOutput.(h/cpp)`
 
 ## Module Relationship
 * A hunt can be customized by Tactic, Data Source, Verbosity, Reaction Type, Aggressiveness.
@@ -35,3 +36,4 @@ Each module consists of multiple sub-modules.
     * Verbosity - `{{Good, Bad, Good + Bad}, {Item, Item + Detail}`
     * Reaction Type
     * Aggressiveness - `{Cursory, Moderate, Careful}`
+* Logging output can take the following forms: `{Regular, Markdown, JSON, XML}`
