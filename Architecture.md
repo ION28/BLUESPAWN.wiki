@@ -14,6 +14,7 @@ Each module consists of multiple sub-modules.
         * `FileSystem.(h/cpp)`
     * ProcessAnalyze
     * `Hunt.(h/cpp)`
+    * `Techniques.(h/cpp)`
 * Monitor
     * FileMonitor (File System Minifilter)
     * ProcessMonitor
