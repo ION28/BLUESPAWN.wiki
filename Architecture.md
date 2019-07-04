@@ -2,6 +2,8 @@ BLUESPAWN consists of three main modules - Hunt, Monitor, and React. Each of the
 
 Each module consists of multiple sub-modules.
 
+## Project Structure
+
 * Hunt
     * Configuration-Settings
         * `CollectInfo.(h/cpp)`
@@ -24,3 +26,9 @@ Each module consists of multiple sub-modules.
     * BLUESPAWN.cpp
 * Logging
     * `Output.(h/cpp)`
+
+## Module Relationship
+* A hunt can be customized by Tactic, Data Source, Verbosity, Reaction Type, Scan Depth.
+    * Tactic - {Initial Access, Execution, Persistence, Privilege Escalation, Defense Evasion, Credential Access, Discovery, Lateral Movement, Collection, Command and Control, Exfiltration, Impact}
+    * Data Source - {Configuration-Settings,  File System, Processes}
+        * MITRE Data Sources - {Windows Event Logs, Anti-virus, Binary File Metadata, Data Loss Prevention, DLL Monitoring, Loaded DLLs, Malware Reverse Engineering, Netflow/Enclave Netflow, Network Intrusion Detection System, Network Protocol Analysis, SSL/TLS Inspection, System Calls}
