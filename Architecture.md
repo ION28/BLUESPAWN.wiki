@@ -30,11 +30,12 @@ Each module consists of multiple sub-modules.
     * `FileOutput.(h/cpp)`
 
 ## Module Relationship
-* A hunt can be customized by Tactic, Data Source, Verbosity, Reaction Type, Aggressiveness.
+* A Hunt can be customized by Tactic, Data Source, Verbosity, Reaction Type, Aggressiveness.
     * Tactic - `{Initial Access, Execution, Persistence, Privilege Escalation, Defense Evasion, Credential Access, Discovery, Lateral Movement, Collection, Command and Control, Exfiltration, Impact}`
     * Data Source - `{Configuration-Settings,  File System, Processes}`
         * MITRE Data Sources - `{Windows Event Logs, Anti-virus, Binary File Metadata, Data Loss Prevention, DLL Monitoring, Loaded DLLs, Malware Reverse Engineering, Netflow/Enclave Netflow, Network Intrusion Detection System, Network Protocol Analysis, SSL/TLS Inspection, System Calls}`
     * Verbosity - `{{Good, Bad, Good + Bad}, {Item, Item + Detail}`
     * Reaction Type
     * Aggressiveness - `{Cursory, Moderate, Careful}`
+* A Technique should have 3 levels of aggressiveness (see above).
 * Logging output can take the following forms: `{Regular, Markdown, JSON, XML}`
