@@ -4,13 +4,14 @@ Each module consists of multiple sub-modules.
 
 * Hunt
     * Configuration-Settings
-        * CollectInfo.(h/cpp)
-        * Registry.(h/cpp)
-        * Services.(h/cpp)
-        * Drivers.(h/cpp)
+        * `CollectInfo.(h/cpp)`
+        * `Registry.(h/cpp)`
+        * `Services.(h/cpp)`
+        * `Drivers.(h/cpp)`
     * FileSystem
-        * FileSystem.(h/cpp)
+        * `FileSystem.(h/cpp)`
     * ProcessAnalyze
+    * `Hunt.(h/cpp)`
 * Monitor
     * FileMonitor (File System Minifilter)
     * ProcessMonitor
@@ -22,4 +23,4 @@ Each module consists of multiple sub-modules.
 * BLUESPAWN (main)
     * BLUESPAWN.cpp
 * Logging
-    * Output.(h/cpp)
+    * `Output.(h/cpp)`
