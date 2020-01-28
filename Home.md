@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 BLUESPAWN is an active defense and Endpoint Detection and Response (EDR) tool designed to be operated by a technical expert to detect, identify, and eliminate malicious activity from a Windows machine. It consists of a client with three modes:
 
 * **Hunt**: actively hunt for malware on a Windows machine. These are all attached to specific MITRE attack techniques.
@@ -7,7 +7,7 @@ BLUESPAWN is an active defense and Endpoint Detection and Response (EDR) tool de
 
 If you want to contribute to BLUESPAWN or are interested in how it works, please refer to our [contributing](contributing) or [architecture](architecture) pages.
 
-## Using BLUESPAWN
+# Using BLUESPAWN
 Download BLUESPAWN binary [here](https://github.com/ION28/BLUESPAWN/releases), then open an Administrative Command Prompt and navigate to the binary.
 
 ### Hunt
