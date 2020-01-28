@@ -1,11 +1,9 @@
-# BLUESPAWN
-
 ## Introduction
-BLUESPAWN is an **active defense** and **Endpoint Detection and Response (EDR)** tool designed to be operated by a technical expert to **detect**, **identify**, and **eliminate** malicious activity from a Windows machine. It consists of a client with three modes:
+BLUESPAWN is an active defense and Endpoint Detection and Response (EDR) tool designed to be operated by a technical expert to detect, identify, and eliminate malicious activity from a Windows machine. It consists of a client with three modes:
 
-* Hunt: actively hunt for malware on a Windows machine.
-* Monitor: passively operate in the background and monitor for suspicious activity. This mode launches a hunt when something is detected.
-* Mitigate: reduces the risk present on a Windows system by looking for weak security policies and settings, then helping an operator fix them.
+* **Hunt**: actively hunt for malware on a Windows machine. These are all attached to specific MITRE attack techniques.
+* **Monitor**: passively operate in the background and monitor for suspicious activity. This mode launches a hunt when something is detected.
+* **Mitigate**: reduces the risk present on a Windows system by looking for weak security policies and settings, then helping an operator fix them.
 
 If you want to contribute to BLUESPAWN or are interested in how it works, please refer to our [contributing](contributing) or [architecture](architecture) pages.
 
@@ -26,12 +24,12 @@ This command will run all the implemented hunts at the cursory level. These hunt
 
 ## Mitigate
 ```cmd
-# Run the mitigations
-.\BLUESPAWN.exe --mitigate
+# Coming soon
 ``
-This command will run all the implemented mitigation checks, and will ask the operatir
 
 ## Hunting Malware
-Below is an overview of our hu
+Below is an overview of the hunts in BLUESPAWN, a description and the MITRE attack technique it's based on.
 
-## Monitoring Systems
+| Name | MITRE Attack | Description |
+---
+| Winlogon Helper DLL | T1004 | Checks for DLL Persistance |
