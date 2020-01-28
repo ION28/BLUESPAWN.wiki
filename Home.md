@@ -32,4 +32,4 @@ Below is an overview of the hunts in BLUESPAWN, a description and the MITRE atta
 
 | Name | MITRE Attack | Description |
 --- | --- | ---
-| Winlogon Helper DLL | T1004 | Checks for DLL Persistance |
+| Winlogon Helper DLL | T1004 | [Checks for DLL Persistance](T1004) |
