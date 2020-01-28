@@ -25,7 +25,7 @@ This command will run all the implemented hunts at the cursory level. These hunt
 ## Mitigate
 ```cmd
 # Coming soon
-``
+```
 
 ## Hunting Malware
 Below is an overview of the hunts in BLUESPAWN, a description and the MITRE attack technique it's based on.
