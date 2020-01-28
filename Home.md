@@ -32,13 +32,13 @@ Below is an overview of the hunts in BLUESPAWN, a description and the MITRE atta
 
 | Name | MITRE Attack | Description |
 |:---:|:---:| ---
-| Winlogon Helper DLL | T1004 | [Checks registry for DLL persistence through Winlogon Helper](T1004) |
-| Logon Scripts | T1037 | [Checks for logon script registry keys](T1037) |
-| New Service | T1050 | [Checks for service installation events](T1050) |
-| Registry Autoruns | T1060 | [Checks the registry for run keys and startup folders](T1060) |
-| Web Shells | T1100 | [Checks local file system for possible web shells](T1100) |
-| Security Support Provider | T1101 | [Checks registry for DLL persistence through LSA-loaded DLLs](T1101) |
-| AppInit DLLs | T1103 | [Checks registry for DLL persistence through AppInit](T1103) |
-| Authentication Package | T1131 | [Checks registry for DLL persistence through authentication packages](T1131) |
-| Application Shimming | T1138 | [Checks registry for persistence through application shimming](T1138) |
-| AppCert DLLs | T1182 | [Checks registry for DLL persistence through AppCert](T1182) |
+| Winlogon Helper DLL | T1004 | [Checks registry for DLL persistence through Winlogon Helper](Hunts#T1004) |
+| Logon Scripts | T1037 | [Checks for logon script registry keys](Hunts#T1037) |
+| New Service | T1050 | [Checks for service installation events](Hunts#T1050) |
+| Registry Autoruns | T1060 | [Checks the registry for run keys and startup folders](Hunts#T1060) |
+| Web Shells | T1100 | [Checks local file system for possible web shells](Hunts#T1100) |
+| Security Support Provider | T1101 | [Checks registry for DLL persistence through LSA-loaded DLLs](Hunts#T1101) |
+| AppInit DLLs | T1103 | [Checks registry for DLL persistence through AppInit](Hunts#T1103) |
+| Authentication Package | T1131 | [Checks registry for DLL persistence through authentication packages](Hunts#T1131) |
+| Application Shimming | T1138 | [Checks registry for persistence through application shimming](Hunts#T1138) |
+| AppCert DLLs | T1182 | [Checks registry for DLL persistence through AppCert](Hunts#T1182) |
