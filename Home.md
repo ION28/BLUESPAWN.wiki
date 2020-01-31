@@ -11,6 +11,8 @@ If you want to contribute to BLUESPAWN or are interested in how it works, please
 Download BLUESPAWN binary [here](https://github.com/ION28/BLUESPAWN/releases), then open an Administrative Command Prompt and navigate to the binary.
 
 ### Hunt
+Hunts can be run at three levels (**Cursory**, **Normal**, and **Intensive**) which each look for threats at a varying level of thoroughness.
+
 ```cmd
 # Run a basic hunt
 .\BLUESPAWN.exe --hunt -l Cursory
