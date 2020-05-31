@@ -15,18 +15,23 @@ Hunts can be run at three levels (**Cursory**, **Normal**, and **Intensive**) wh
 
 ```cmd
 # Run a basic hunt
-.\BLUESPAWN.exe --hunt -l Cursory
+BLUESPAWN-client.exe --hunt -l Normal --reaction=carve-memory,log,remove-value --log=console,xml --debug
 ```
-This command will run all the implemented hunts at the cursory level. These hunts will print information about anything suspicious they find, but will not actively do anything about them. More information can be found [here](hunts)
+This command will run all the implemented hunts at the normal level. These hunts will print information about anything suspicious they find, but will not actively do anything about them. More information can be found [here](hunts). Other examples of running hunts:
+
+```cmd
+BLUESPAWN-client.exe --hunt -l Cursory --hunts=TXXX,TXXX
+BLUESPAWN-client.exe --hunt -l Cursory --exclude-hunts=TXXX,TXXX
+```
 
 ### Monitor
 ```cmd
-# Coming soon
+BLUESPAWN-client.exe --monitor -l Normal --reaction=carve-memory,log,remove-value --log=console,xml
 ```
 
 ## Mitigate
 ```cmd
-# Coming soon
+BLUESPAWN-client.exe --mitigate=enforce
 ```
 
 # What BLUESPAWN Hunts
