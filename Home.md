@@ -33,19 +33,3 @@ BLUESPAWN-client.exe --monitor -l Normal --reaction=carve-memory,log,remove-valu
 ```cmd
 BLUESPAWN-client.exe --mitigate=enforce
 ```
-
-# What BLUESPAWN Hunts
-Below is an overview of the hunts in BLUESPAWN, a description and the MITRE attack technique it's based on.
-
-| Name | MITRE Attack | Description |
-|:---:|:---:| ---
-| Winlogon Helper DLL | [T1004](Hunts#T1004) | Checks registry for DLL persistence through Winlogon Helper |
-| Logon Scripts | [T1037](Hunts#T1037) | Checks for logon script registry keys |
-| New Service | [T1050](Hunts#T1050) | Checks for service installation events |
-| Registry Autoruns | [T1060](Hunts#T1060) | Checks the registry for run keys and startup folders |
-| Web Shells | [T1100](Hunts#T1100) | Checks local file system for possible web shells |
-| Security Support Provider | [T1101](Hunts#T1101) | Checks registry for DLL persistence through LSA-loaded DLLs |
-| AppInit DLLs | [T1103](Hunts#T1103) | Checks registry for DLL persistence through AppInit |
-| Authentication Package | [T1131](Hunts#T1131) | Checks registry for DLL persistence through authentication packages|
-| Application Shimming | [T1138](Hunts#T1138) | Checks registry for persistence through application shimming |
-| AppCert DLLs | [T1182](Hunts#T1182) | Checks registry for DLL persistence through AppCert |
