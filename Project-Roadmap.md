@@ -14,6 +14,7 @@ Encourage more people to get involved in the development
 * Scan Mode / Multithreading / Internals Overhaul
 * Strict adherence to code style guidelines
 * Add JSON Sink
+* Clangformat package for styling
 
 ### Medium Term (2 - 6 months)
 * Scan mode improvements
