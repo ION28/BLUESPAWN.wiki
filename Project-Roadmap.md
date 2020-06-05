@@ -13,15 +13,16 @@ Encourage more people to get involved in the development
 ### Short Term (~1 month)
 * Scan Mode / Multithreading / Internals Overhaul
 * Strict adherence to code style guidelines
-* Analyze & Implement additional Runkeys from Hexacorn and Autoruns
+* Add JSON Sink
 
 ### Medium Term (2 - 6 months)
 * Scan mode improvements
 * Modify hunts to contextualize detections
 * More Utilities
   * Scheduled Tasks
+  * CollectInfo to gather local system info (ie to record stuff like hostname, ip, etc) and add functions (ie to determine if running on a DC)
 * Begin agent DLL
-* Add `--config` option
+* Add `--config` option with YML
 * Add Network Sink
 * More and improved hunts & mitigations
 
@@ -30,6 +31,22 @@ Encourage more people to get involved in the development
 * BaaS (Bluespawn as a [Windows] Service)
 * Add support for AMSI
 * More and improved hunts & mitigations
+
+### Ongoing/Medium Term Hunts / detection work
+* T1197 - BITS Jobs
+  * https://github.com/harleyQu1nn/AggressorScripts/blob/master/Persistence/Bitsadmin.cna
+* T1053 - Scheduled Tasks
+* T1504 - PowerShell Profiles
+* T1209 - Time Providers
+* T1180 - Screensaver
+* Analyze & Implement additional Runkeys from Hexacorn and Autoruns (including AeDebug, Terminal Services, Active Setup, and Taskman)
+* T1202 - Indirect Command Execution (ie LOLBINS)
+* T1117 - Regsvr32
+  * https://github.com/0xpwntester/CB-Threat-Hunting/blob/master/ATT%26CK/T1117%20-%20Regsvr32%20detection
+* T1178 and others - Active Directory Persistence - https://adsecurity.org/?p=1929
+* T1158 - Hidden Files/Directories
+* T1137 - Office Application Startup
+* [Long term] WMI persistence
 
 ## Client Linux
 
