@@ -42,6 +42,7 @@ Encourage more people to get involved in the development
 * T1180 - Screensaver
 * Analyze & Implement additional Runkeys from Hexacorn and Autoruns (including AeDebug, Terminal Services, Active Setup, and Taskman)
 * CLR persistence - https://vxug.fakedoma.in/papers/Common%20Language%20Runtime%20Hook%20for%20Persistence%20_%20Context%20Information%20Security.pdf
+* T1112 - Modify Registry, https://gist.github.com/Cyb3rWard0g/a4a115fd3ab518a0e593525a379adee3
 * T1202 - Indirect Command Execution (ie LOLBINS)
 * T1117 - Regsvr32
   * https://github.com/0xpwntester/CB-Threat-Hunting/blob/master/ATT%26CK/T1117%20-%20Regsvr32%20detection
