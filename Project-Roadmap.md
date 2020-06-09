@@ -45,6 +45,7 @@ Encourage more people to get involved in the development
 * All process command line related hunts (source: event logs process creation command line, and eventually agent DLL)
 * T1112 - Modify Registry, https://gist.github.com/Cyb3rWard0g/a4a115fd3ab518a0e593525a379adee3
 * T1202 - Indirect Command Execution (ie LOLBINS)
+* T1075 - Pass the hash, see sigma
 * T1117 - Regsvr32
   * https://github.com/0xpwntester/CB-Threat-Hunting/blob/master/ATT%26CK/T1117%20-%20Regsvr32%20detection
 * T1178 and others - Active Directory Persistence - https://adsecurity.org/?p=1929
