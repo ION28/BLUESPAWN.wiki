@@ -36,6 +36,7 @@ Encourage more people to get involved in the development
 ### Ongoing/Medium Term Hunts / detection work
 * T1197 - BITS Jobs
   * https://github.com/harleyQu1nn/AggressorScripts/blob/master/Persistence/Bitsadmin.cna
+  * https://github.com/Kudaes/LOLBITS
 * T1053 - Scheduled Tasks
 * T1504 - PowerShell Profiles
 * T1209 - Time Providers
