@@ -49,6 +49,7 @@ Encourage more people to get involved in the development
 * T1112 - Modify Registry, https://gist.github.com/Cyb3rWard0g/a4a115fd3ab518a0e593525a379adee3
 * T1202 - Indirect Command Execution (ie LOLBINS)
 * T1075 - Pass the hash, see sigma
+* T1088 - UAC Bypasses
 * T1054 - Hosts file tampering
 * T1113 - (needs API monitoring), screen capture (see conversation with Jack in Discord)
 * T1117 - Regsvr32
