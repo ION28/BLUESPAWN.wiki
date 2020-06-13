@@ -42,6 +42,9 @@ Encourage more people to get involved in the development
 * T1504 - PowerShell Profiles
 * T1209 - Time Providers
 * T1180 - Screensaver
+* Phantom DLL Hunt
+  * Wsearch (See Hexacorn Beyond the run key 5 for others)
+  * https://www.cybereason.com/hubfs/Cybereason%20Labs%20Analysis%20Operation%20Cobalt%20Kitty-Part1.pdf
 * Analyze & Implement additional Runkeys from Hexacorn and Autoruns (including AeDebug, Terminal Services, Active Setup, and Taskman)
   * TrustedSec Autorun https://www.trustedsec.com/blog/abusing-windows-telemetry-for-persistence/
   * Read through every Hexacorn blog
