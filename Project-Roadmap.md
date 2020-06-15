@@ -63,6 +63,8 @@ Encourage more people to get involved in the development
 * T1178 and others - Active Directory Persistence - https://adsecurity.org/?p=1929
 * WMI things [1](https://github.com/bluscreenofjeff/AggressorScripts/blob/master/CCDC/sysinternal-killer.cna), [2](https://pentestarmoury.com/2016/07/13/151/), and other much better references for WMI persistence
 * T1158 - Hidden Files/Directories
+* Hersey's Gate https://zerosum0x0.blogspot.com/2020/06/heresys-gate-kernel-zwntdll-scraping.html
+  * analyze services with .sys endings
 * T1137 - Office Application Startup
 * [Long term] WMI persistence
 
