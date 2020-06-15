@@ -48,6 +48,7 @@ Encourage more people to get involved in the development
 * Analyze & Implement additional Runkeys from Hexacorn and Autoruns (including AeDebug, Terminal Services, Active Setup, and Taskman)
   * TrustedSec Autorun https://www.trustedsec.com/blog/abusing-windows-telemetry-for-persistence/
   * Read through every Hexacorn blog
+  * GINA DLL (slide 167) https://github.com/zerosum0x0/defcon-25-workshop/blob/master/DEFCON25.pdf
 * T1027 - Looking for sketchy desktop.ini's https://isc.sans.edu/forums/diary/Desktopini+as+a+postexploitation+tool/25912/
 * CLR persistence - https://vxug.fakedoma.in/papers/Common%20Language%20Runtime%20Hook%20for%20Persistence%20_%20Context%20Information%20Security.pdf
 * All process command line related hunts (source: event logs process creation command line, and eventually agent DLL)
