@@ -70,6 +70,9 @@ Encourage more people to get involved in the development
 * T1137 - Office Application Startup
 * [Long term] WMI persistence
 * Mitigation: Print Spooler service should be disabled on domain controllers
+* PoshC2 IOCs
+  * https://labs.nettitude.com/blog/detecting-poshc2-indicators-of-compromise/
+  * https://github.com/nettitude/PoshC2_IOCs
 
 ## Client Linux
 
