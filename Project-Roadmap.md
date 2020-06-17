@@ -61,6 +61,8 @@ Encourage more people to get involved in the development
 * T1117 - Regsvr32
   * https://github.com/0xpwntester/CB-Threat-Hunting/blob/master/ATT%26CK/T1117%20-%20Regsvr32%20detection
 * T1178 and others - Active Directory Persistence - https://adsecurity.org/?p=1929
+  * Kerberoasting hunt - https://www.trimarcsecurity.com/post/trimarcresearch-detecting-kerberoasting-activity
+    * ensure correct audit is enabled (add to mitigation)
 * WMI things [1](https://github.com/bluscreenofjeff/AggressorScripts/blob/master/CCDC/sysinternal-killer.cna), [2](https://pentestarmoury.com/2016/07/13/151/), and other much better references for WMI persistence
 * T1158 - Hidden Files/Directories
 * Hersey's Gate https://zerosum0x0.blogspot.com/2020/06/heresys-gate-kernel-zwntdll-scraping.html
