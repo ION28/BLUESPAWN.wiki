@@ -69,6 +69,7 @@ Encourage more people to get involved in the development
   * analyze services with .sys endings
 * T1137 - Office Application Startup
 * [Long term] WMI persistence
+* Mitigation: Print Spooler service should be disabled on domain controllers
 
 ## Client Linux
 
