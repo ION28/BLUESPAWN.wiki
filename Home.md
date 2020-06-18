@@ -6,5 +6,6 @@ BLUESPAWN is an active defense and Endpoint Detection and Response (EDR) tool de
 * **Mitigate**: reduces the risk present on a Windows system by looking for weak security policies and settings, then helping an operator fix them.
 
 Check out the following pages to learn more about BLUESPAWN!
-* [Getting Started](https://github.com/ION28/BLUESPAWN/wiki/Getting-Started) 
+* [Getting Started](https://github.com/ION28/BLUESPAWN/wiki/Getting-Started)
+* [Examples of BLUESPAWN in Action](https://github.com/ION28/BLUESPAWN/wiki/Examples)
 * [Project Roadmap](https://github.com/ION28/BLUESPAWN/wiki/Project-Roadmap)
