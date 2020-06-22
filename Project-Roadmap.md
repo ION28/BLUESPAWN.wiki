@@ -15,6 +15,7 @@ Encourage more people to get involved in the development
 * Strict adherence to code style guidelines
 * Add JSON Sink
 * Clangformat package for styling
+* Add mitigation for installing Sysmon (use winhttp, see message from Jack)
 
 ### Medium Term (2 - 6 months)
 * Scan mode improvements
