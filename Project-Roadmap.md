@@ -73,6 +73,7 @@ Encourage more people to get involved in the development
 * PoshC2 IOCs
   * https://labs.nettitude.com/blog/detecting-poshc2-indicators-of-compromise/
   * https://github.com/nettitude/PoshC2_IOCs
+* Shell open command persistence described here: https://blog.malwarebytes.com/threat-analysis/2016/07/untangling-kovter/
 
 ## Client Linux
 
