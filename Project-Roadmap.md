@@ -58,6 +58,7 @@ Encourage more people to get involved in the development
 * T1075 - Pass the hash, see sigma
 * T1088 - UAC Bypasses
 * T1054 - Hosts file tampering
+* File Association hunt
 * T1113 - (needs API monitoring), screen capture (see conversation with Jack in Discord)
 * T1117 - Regsvr32
   * https://github.com/0xpwntester/CB-Threat-Hunting/blob/master/ATT%26CK/T1117%20-%20Regsvr32%20detection
