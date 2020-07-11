@@ -11,10 +11,10 @@ Encourage more people to get involved in the development
 ## Client Windows
 
 ### Short Term (~1 month)
-* Scan Mode / Multithreading / Internals Overhaul
+* [in progress, testing phase] Scan Mode / Multithreading / Internals Overhaul
 * Strict adherence to code style guidelines
 * Add JSON Sink
-* Clangformat package for styling
+* ~Clangformat package for styling~
 * Add mitigation for installing Sysmon (use winhttp, see message from Jack)
 
 ### Medium Term (2 - 6 months)
