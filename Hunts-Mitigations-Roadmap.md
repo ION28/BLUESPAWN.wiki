@@ -3,6 +3,7 @@
 ## Windows
 * Operation CustomInstruction
 * Add these YARA rules https://github.com/sbousseaden/YaraHunts
+* RID Hijacking - https://pentestlab.blog/2020/02/12/persistence-rid-hijacking/
 * T1197 - BITS Jobs
   * https://github.com/harleyQu1nn/AggressorScripts/blob/master/Persistence/Bitsadmin.cna
   * https://github.com/Kudaes/LOLBITS
