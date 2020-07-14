@@ -26,6 +26,7 @@
 * T1075 - Pass the hash, see sigma
 * T1088 - UAC Bypasses
 * T1054 - Hosts file tampering
+* Hunt for malicious network providers
 * Cred stealing persistence: https://github.com/gtworek/PSBits/tree/master/PasswordStealing/NPPSpy
 * File Association hunt
 * T1113 - (needs API monitoring), screen capture (see conversation with Jack in Discord)
