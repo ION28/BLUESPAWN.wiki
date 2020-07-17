@@ -27,6 +27,7 @@
 * T1088 - UAC Bypasses
 * T1054 - Hosts file tampering
 * Hunt for malicious network providers
+  * https://github.com/gtworek/PSBits/blob/master/PasswordStealing/NPPSpy/Get-NetworkProviders.ps1
 * Cred stealing persistence: https://github.com/gtworek/PSBits/tree/master/PasswordStealing/NPPSpy
 * File Association hunt
 * T1113 - (needs API monitoring), screen capture (see conversation with Jack in Discord)
