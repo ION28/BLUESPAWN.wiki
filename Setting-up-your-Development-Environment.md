@@ -9,14 +9,14 @@ You _may_ be able to get this to run on different OSs / environments, but we str
 
 ## Cloning the repository and downloading dependencies
 
-Clone the repo and installing submodules
+Clone the repo and install the submodules
 ```bash
 git clone https://github.com/ION28/BLUESPAWN.git
 cd BLUESPAWN
 git submodule update --init --recursive
 ```
 
-Install dependencies
+In a command prompt window in the BLUESPAWN main folder, run the following to install the project's dependencies
 ```cmd
 cd vcpkg
 .\bootstrap-vcpkg.bat
