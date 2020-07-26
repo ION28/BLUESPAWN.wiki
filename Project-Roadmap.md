@@ -3,19 +3,20 @@
 ## Project Organization
 
 Encourage more people to get involved in the development
-* Wiki pages
-* Make docs easy to find
-* More Discord development sessions
-* Contribution guidelines
+* ~Wiki pages~
+* ~Make docs easy to find~
+* [in progress] More Discord development sessions
+* [in progress] Contribution guidelines
 
 ## Client Windows
 
 ### Short Term (~1 month)
 * [in progress, testing phase] Scan Mode / Multithreading / Internals Overhaul
-* Strict adherence to code style guidelines
+* ~Strict adherence to code style guidelines (clang-format)~
 * Add JSON Sink
 * ~Clangformat package for styling~
 * Add mitigation for installing Sysmon (use winhttp, see message from Jack)
+* Update BLUESPAWN to utilize new MITRE ATT&CK Subtechniques
 
 ### Medium Term (2 - 6 months)
 * Scan mode improvements
