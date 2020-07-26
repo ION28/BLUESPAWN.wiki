@@ -27,6 +27,7 @@ Encourage more people to get involved in the development
 * Add `--config` option with YML
 * Add Network Sink
 * More and improved hunts & mitigations
+* Stronger Atomic Red Team / other testing
 
 ### Long Term (6+ months)
 * Alice in Kernelland
