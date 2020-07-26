@@ -33,6 +33,7 @@ Encourage more people to get involved in the development
 * BaaS (Bluespawn as a [Windows] Service)
 * Add support for AMSI
 * More and improved hunts & mitigations
+* ETW using krabsetw, see https://github.com/pathtofile/Sealighter
 
 ## Client Linux
 
