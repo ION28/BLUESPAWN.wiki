@@ -27,7 +27,7 @@
 * T1112 - Modify Registry, https://gist.github.com/Cyb3rWard0g/a4a115fd3ab518a0e593525a379adee3
 * T1202 - Indirect Command Execution (ie LOLBINS)
 * T1075 - Pass the hash, see sigma
-* T1088 - UAC Bypasses
+* T1088 - UAC Bypasses (see closed issue 205)
 * T1054 - Hosts file tampering
 * Hunt for malicious network providers
   * https://github.com/gtworek/PSBits/blob/master/PasswordStealing/NPPSpy/Get-NetworkProviders.ps1
@@ -54,6 +54,9 @@
 * Shell open command persistence described here: https://blog.malwarebytes.com/threat-analysis/2016/07/untangling-kovter/
 * Mitigation to Disable SMB Compression
 * Hunt for shares open to everyone T1077 Analyze Windows Admin Shares (https://docs.microsoft.com/en-us/windows/desktop/api/lmshare/nf-lmshare-netshareenum)
+* Hunt for directory browsing is enabled (see closed issue 212 https://serverfault.com/a/395919)
+* Powershell mitigations (see closed issue 248, transcript logging, lockdown policy, etc)
+* hunt for instances of Disallow run (closed issue 257)
 
 
 ## Linux
