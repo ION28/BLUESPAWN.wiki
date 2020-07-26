@@ -11,12 +11,12 @@ Encourage more people to get involved in the development
 ## Client Windows
 
 ### Short Term (~1 month)
-* [in progress, testing phase] Scan Mode / Multithreading / Internals Overhaul
+* [in progress, testing phase] [Scan Mode / Multithreading / Internals Overhaul](https://github.com/ION28/BLUESPAWN/pull/352)
 * ~Strict adherence to code style guidelines (clang-format)~
-* Add JSON Sink
+* [Add JSON Sink](https://github.com/ION28/BLUESPAWN/issues/353)
 * ~Clangformat package for styling~
-* Add mitigation for installing Sysmon (use winhttp, see message from Jack)
-* Update BLUESPAWN to utilize new MITRE ATT&CK Subtechniques
+* [Add mitigation for installing Sysmon](https://github.com/ION28/BLUESPAWN/issues/354) (use winhttp, see message from Jack)
+* [Update BLUESPAWN to utilize new MITRE ATT&CK Subtechniques](https://github.com/ION28/BLUESPAWN/issues/350)
 
 ### Medium Term (2 - 6 months)
 * Scan mode improvements
