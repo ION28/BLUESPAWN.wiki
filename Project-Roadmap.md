@@ -22,7 +22,7 @@ Encourage more people to get involved in the development
 * Modify hunts to contextualize detections
 * More Utilities
   * Scheduled Tasks
-  * CollectInfo to gather local system info (ie to record stuff like hostname, ip, etc) and add functions (ie to determine if running on a DC)
+  * CollectInfo to gather local system info (ie to record stuff like hostname, ip, etc) and add functions (ie to determine if running on a DC) (update T1136 when this is done)
 * Begin agent DLL
 * Add `--config` option with YML
 * Add Network Sink
