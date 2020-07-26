@@ -8,6 +8,7 @@
   * https://github.com/harleyQu1nn/AggressorScripts/blob/master/Persistence/Bitsadmin.cna
   * https://github.com/Kudaes/LOLBITS
 * T1053 - Scheduled Tasks
+  * look at closed issue 12
 * T1504 - PowerShell Profiles
 * T1209 - Time Providers
 * T1180 - Screensaver
@@ -38,18 +39,21 @@
 * T1178 and others - Active Directory Persistence - https://adsecurity.org/?p=1929
   * Kerberoasting hunt - https://www.trimarcsecurity.com/post/trimarcresearch-detecting-kerberoasting-activity
     * ensure correct audit is enabled (add to mitigation)
+* T1098 Account Manipulation 
+  * hunt for specific things like this https://github.com/Neo23x0/sigma/blob/82cae6d63c9c2f6d3e86c57e11497d86279b9f95/rules/windows/builtin/win_user_added_to_local_administrators.yml
 * WMI things [1](https://github.com/bluscreenofjeff/AggressorScripts/blob/master/CCDC/sysinternal-killer.cna), [2](https://pentestarmoury.com/2016/07/13/151/), and other much better references for WMI persistence
+  * see resources in closed issue #29 including https://twitter.com/mattifestation/status/899646620148539397
 * T1158 - Hidden Files/Directories
 * Hersey's Gate https://zerosum0x0.blogspot.com/2020/06/heresys-gate-kernel-zwntdll-scraping.html
   * analyze services with .sys endings
 * T1137 - Office Application Startup
-* [Long term] WMI persistence
 * Mitigation: Print Spooler service should be disabled on domain controllers
 * PoshC2 IOCs
   * https://labs.nettitude.com/blog/detecting-poshc2-indicators-of-compromise/
   * https://github.com/nettitude/PoshC2_IOCs
 * Shell open command persistence described here: https://blog.malwarebytes.com/threat-analysis/2016/07/untangling-kovter/
 * Mitigation to Disable SMB Compression
+* Hunt for shares open to everyone T1077 Analyze Windows Admin Shares (https://docs.microsoft.com/en-us/windows/desktop/api/lmshare/nf-lmshare-netshareenum)
 
 
 ## Linux
