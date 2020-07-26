@@ -29,6 +29,7 @@
 * T1075 - Pass the hash, see sigma
 * T1088 - UAC Bypasses (see closed issue 205)
 * T1054 - Hosts file tampering
+* Dll Hijacking 1038 - see closed issue 265
 * Hunt for malicious network providers
   * https://github.com/gtworek/PSBits/blob/master/PasswordStealing/NPPSpy/Get-NetworkProviders.ps1
 * Cred stealing persistence: https://github.com/gtworek/PSBits/tree/master/PasswordStealing/NPPSpy
@@ -57,6 +58,8 @@
 * Hunt for directory browsing is enabled (see closed issue 212 https://serverfault.com/a/395919)
 * Powershell mitigations (see closed issue 248, transcript logging, lockdown policy, etc)
 * hunt for instances of Disallow run (closed issue 257)
+* hunt stored credentials in the registry like `"HKLM:SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon" -Name AutoAdminLogon`
+* Analysis of .lnk and .settingcontent-ms files
 
 
 ## Linux
