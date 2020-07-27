@@ -20,9 +20,7 @@ In a command prompt window in the BLUESPAWN main folder, run the following to in
 ```cmd
 cd vcpkg
 .\bootstrap-vcpkg.bat
-.\vcpkg.exe install cxxopts:x64-windows-static
-.\vcpkg.exe install yara:x64-windows-static
-.\vcpkg.exe install libzip:x64-windows-static
+.\vcpkg.exe install @../vcpkg_response_file.txt
 .\vcpkg.exe integrate install
 cd ..
 ```
