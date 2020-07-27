@@ -24,7 +24,6 @@ cd vcpkg
 .\vcpkg.exe integrate install
 cd ..
 ```
-Note: If you want to build the x86 version of the client, you'll need to replace the x64 with x86 in the above commands.
 
 ## Working on code
 
