@@ -16,7 +16,9 @@ cd BLUESPAWN
 git submodule update --init --recursive
 ```
 
-In a command prompt window in the BLUESPAWN main folder, run the following to install the project's dependencies
+In a command prompt window in the BLUESPAWN main folder, run the following to install the project's dependencies.
+
+NOTE: This is going to take at least 25 min probably, but once this is done, you'll probably never need to rerun this.
 ```cmd
 cd vcpkg
 .\bootstrap-vcpkg.bat
