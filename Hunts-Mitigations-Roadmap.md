@@ -27,6 +27,7 @@
 * T1112 - Modify Registry, https://gist.github.com/Cyb3rWard0g/a4a115fd3ab518a0e593525a379adee3
 * T1202 - Indirect Command Execution (ie LOLBINS)
 * T1075 - Pass the hash, see sigma
+* System Log Event IDs 4614,4610,4611, and 4622 : indicators code has been loaded into the LSA or SAM that is watching password changes.
 * T1088 - UAC Bypasses (see closed issue 205)
 * T1054 - Hosts file tampering
 * Dll Hijacking 1038 - see closed issue 265
