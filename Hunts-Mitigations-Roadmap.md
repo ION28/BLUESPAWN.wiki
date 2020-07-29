@@ -11,6 +11,7 @@
   * look at closed issue 12
 * T1504 - PowerShell Profiles
 * T1209 - Time Providers
+* T1546.015 - Component Object Model Hijacking -> see atomic red team tests which we don't cover atm
 * T1180 - Screensaver
 * hunting secretsdump https://twitter.com/SBousseaden/status/1286750095296335883?s=20
 * event log hunts: https://github.com/OTRF/detection-hackathon-apt29/tree/master/rules%2Fsigma%2Fwindows
