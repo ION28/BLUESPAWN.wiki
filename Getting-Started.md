@@ -6,7 +6,7 @@ Perform a hunt for malicious activity on a system by looking for evidence of ove
 
 ```cmd
 # Run a basic hunt
-BLUESPAWN-client-x64.exe --hunt --level Normal --reaction=log --log=console
+BLUESPAWN-client-x64.exe --hunt -a Normal --react=log --log=console
 ```
 This command will run all of the implemented hunts at the Normal level. These hunts will print information about anything suspicious they find, but will not actively do anything about them.
 
@@ -14,8 +14,8 @@ This command will run all of the implemented hunts at the Normal level. These hu
 You can pass some additional arguments to extend or change how BLUESPAWN operates in Hunt mode.
 * `--hunts=TXXX,TXXX` : pass a comma separated list of MITRE ATT&CK Techniques to only hunt for specific techniques
 * `--exclude-hunts=TXXX,TXXX` : pass a comma separated list of MITRE ATT&CK Techniques to EXCLUDE from a hunt. This runs every implemented hunt except the ones you specify
-* `--level` : pass either Cursory, Normal, or Intensive to specify how invasive to check. Generally hunts take longer & generate more false positives as the level increases.
-* `--reaction=log,carve-memory` : pass a comma separated list of the available reactions listed below to customize how BLUESPAWN can respond to detected threats
+* `-a Normal, --aggressiveness=Normal` : pass either Cursory, Normal, or Intensive to specify how invasive to check. Generally hunts take longer & generate more false positives as the level increases.
+* `-r log,carve-memory, --react=log,carve-memory` : pass a comma separated list of the available reactions listed below to customize how BLUESPAWN can respond to detected threats
   * `log` : default, records the detection
   * `remove-value` : removes a detected registry value
   * `suspend` : suspends a detected process
@@ -30,7 +30,7 @@ Set BLUESPAWN in monitor mode to continuously watch for any evidence of malware 
 
 ```cmd
 # Monitor the system for threats
-BLUESPAWN-client-x64.exe --monitor --level Normal --reaction=log --log=console,xml
+BLUESPAWN-client-x64.exe --monitor -a Normal --react=log --log=console,xml
 ```
 
 ### Modifiers / Additional Arguments
@@ -42,10 +42,10 @@ Run BLUESPAWN in mitigate mode to audit or enforce a variety of DoD STIG setting
 
 ```cmd
 # Audit the current system against available STIG settings/Mitigations 
-BLUESPAWN-client-x64.exe --mitigate=audit
+BLUESPAWN-client-x64.exe --mitigate --action=audit
 
 # Enforce compliance of the current system against available STIG settings/Mitigations
-BLUESPAWN-client-x64.exe --mitigate=enforce
+BLUESPAWN-client-x64.exe --mitigate --action=enforce
 ```
 
 
