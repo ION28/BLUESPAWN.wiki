@@ -6,7 +6,7 @@ The below sections will outline a variety of commands/methods that can be used t
 ### Monitor Mode
 You can launch monitor mode in one window and leave it open while performing any of the below attacks to generate alerts that was as well.
 ```cmd
-.\BLUESPAWN-client-x64.exe --monitor --level Normal --reaction=log --log=console,xml
+.\BLUESPAWN-client-x64.exe --monitor -a Normal --react=log --log=console,xml
 ```
 
 ## T1015 - Accessibility Features
@@ -18,7 +18,7 @@ reg add "HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Image File Execution 
 
 Perform a Hunt with BLUESPAWN for T1015
 ```cmd
-.\BLUESPAWN-client-x64.exe --hunt --level Normal --hunts=T1015 --reaction=log,remove-value --log=console,xml
+.\BLUESPAWN-client-x64.exe --hunt -a Normal --hunts=T1015 --react=log,remove-value --log=console,xml
 ```
 
 ## T1055 - Process Injection
@@ -41,7 +41,7 @@ migrate PID
 
 Perform a Hunt with BLUESPAWN for T1055
 ```cmd
-.\BLUESPAWN-client-x64.exe --hunt --level Normal --hunts=T1055 --reaction=log,carve-memory --log=console,xml
+.\BLUESPAWN-client-x64.exe --hunt -a Normal --hunts=T1055 --react=log,carve-memory --log=console,xml
 ```
 
 
@@ -54,5 +54,5 @@ reg add HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Run /v Payload /d "powers
 
 Perform a Hunt with BLUESPAWN for T1060
 ```cmd
-.\BLUESPAWN-client-x64.exe --hunt --level Normal --hunts=T1060 --reaction=log,remove-value --log=console,xml
+.\BLUESPAWN-client-x64.exe --hunt -a Normal --hunts=T1060 --react=log,remove-value --log=console,xml
 ```
