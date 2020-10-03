@@ -16,7 +16,7 @@ cd BLUESPAWN
 git submodule update --init --recursive
 ```
 
-In a command prompt window in the BLUESPAWN main folder, run the following to install the project's dependencies.
+In a command prompt (not PowerShell) window in the BLUESPAWN main folder, run the following to install the project's dependencies. It is recommended to add this folder to Windows Defender's or another AV product's folders exclusion list.
 
 NOTE: This is going to take at least 25 min probably, but once this is done, you'll likely never need to rerun this.
 ```cmd
