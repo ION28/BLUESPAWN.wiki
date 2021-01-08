@@ -63,63 +63,63 @@ BLUESPAWN comes prepackaged with a number of mitigations and mitigation policies
 An example configuration file defining mitigation M1025 is provided below. This file has been commented with JavaScript comments, but our JSON parsing library does not allow these. If you intend to use this for any purpose, please remove the comments first.
 ```JavaScript
 {
-	"mitigations": [
-		{
-			// Required to be unique. This defines the mitigation name.
-			"name": "M1025 - Privileged Process Integrity",
+  "mitigations": [
+    {
+      // Required to be unique. This defines the mitigation name.
+      "name": "M1025 - Privileged Process Integrity",
 
-			// This is not required, but it is highly recommended. A description makes it clear what a mitigation does.
-			"description": "Protect processes with high privileges that can be used to interact with critical system components through use of protected process light, anti-process injection defenses, or other process integrity enforcement measures", 
+      // This is not required, but it is highly recommended. A description makes it clear what a mitigation does.
+      "description": "Protect processes with high privileges that can be used to interact with critical system components through use of protected process light, anti-process injection defenses, or other process integrity enforcement measures", 
 
-			// Specify the software associated with this mitigation. Note that as mitigations are still in development,
-			// automatic software detection for non-windows software is not yet complete. This is required.
-			"software": "Windows",
+      // Specify the software associated with this mitigation. Note that as mitigations are still in development,
+      // automatic software detection for non-windows software is not yet complete. This is required.
+      "software": "Windows",
 
-			// This specifies the policies that compose this mitigation. This is required.
-			"policies": [
-				{
-					// This tells BLUESPAWN how the policy should be interpreted. This is required.
-					// For other options, see the documentation under headers/mitigation/policy
-					"policy-type": "registry-value-policy",
+      // This specifies the policies that compose this mitigation. This is required.
+      "policies": [
+        {
+          // This tells BLUESPAWN how the policy should be interpreted. This is required.
+          // For other options, see the documentation under headers/mitigation/policy
+          "policy-type": "registry-value-policy",
 
-					// The name of the policy. This should be short. It is required.
-					"name": "Run LSA As PPL",
+          // The name of the policy. This should be short. It is required.
+          "name": "Run LSA As PPL",
 
-					// The description of what the policy does and why it matters. Optional but highly recommended.
-					"description": "Run the Local Security Authority as a Protected Process Lite, preventing process injection and other attacks on lsass.exe's memory",
+          // The description of what the policy does and why it matters. Optional but highly recommended.
+          "description": "Run the Local Security Authority as a Protected Process Lite, preventing process injection and other attacks on lsass.exe's memory",
 
-					// The minimum enforcement level at which the policy should be run. Generally speaking, low
-					// enforcement levels are used when there are little to no negative side effects, moderate when
-					// there may be negative side effects, but they are considered normal (i.e. UAC), and high when
-					// enforcing the policy may cause problems (i.e. egress filtering)
-					"enforcement-level": "moderate",
+          // The minimum enforcement level at which the policy should be run. Generally speaking, low
+          // enforcement levels are used when there are little to no negative side effects, moderate when
+          // there may be negative side effects, but they are considered normal (i.e. UAC), and high when
+          // enforcing the policy may cause problems (i.e. egress filtering)
+          "enforcement-level": "moderate",
 
-					// The minimum software version. For windows, this is the windows NT major version, followed by
-					// the minor version, and optionally the build number. This may be omitted. Note that 
-					// max-software-version may also be specified.
-					"min-software-version": "6.3",
+          // The minimum software version. For windows, this is the windows NT major version, followed by
+          // the minor version, and optionally the build number. This may be omitted. Note that 
+          // max-software-version may also be specified.
+          "min-software-version": "6.3",
 
-					// Since this is a registry value policy, it is used to apply some change to one or more registry
-					// value. A key path is required to select which value. Note that * may be used to match any key
-					// i.e. "HKLM\\SYSTEM\\CurrentControlSet\\Services\\NetBT\\Parameters\\Interfaces\\*" matches all
-					// keys under interfaces.
-					"key-path": "HKLM\\System\\CurrentControlSet\\Control\\Lsa",
+          // Since this is a registry value policy, it is used to apply some change to one or more registry
+          // value. A key path is required to select which value. Note that * may be used to match any key
+          // i.e. "HKLM\\SYSTEM\\CurrentControlSet\\Services\\NetBT\\Parameters\\Interfaces\\*" matches all
+          // keys under interfaces.
+          "key-path": "HKLM\\System\\CurrentControlSet\\Control\\Lsa",
 
-					// The name of the value for which this policy applies
-					"value-name": "RunAsPPL",
+          // The name of the value for which this policy applies
+          "value-name": "RunAsPPL",
 
-					// The value of the data to check for with this value
-					"data-value": 1,
+          // The value of the data to check for with this value
+          "data-value": 1,
 
-					// The type of the data to check for with this value. This must be REG_SZ, REG_DWORD, REG_MULTI_SZ,
-					// or REG_BINARY. 
-					"data-type": "REG_DWORD",
+          // The type of the data to check for with this value. This must be REG_SZ, REG_DWORD, REG_MULTI_SZ,
+          // or REG_BINARY. 
+          "data-type": "REG_DWORD",
 
-					// The type of registry value policy. This requires the value to hold the exact data specified
-					// For other options, see the documentation under headers/mitigation/policy/RegistryPolicy.h
-					"registry-value-policy-type": "require-exact"
-				}
-			]
-		}
-	]
+          // The type of registry value policy. This requires the value to hold the exact data specified
+          // For other options, see the documentation under headers/mitigation/policy/RegistryPolicy.h
+          "registry-value-policy-type": "require-exact"
+        }
+      ]
+    }
+  ]
 }
